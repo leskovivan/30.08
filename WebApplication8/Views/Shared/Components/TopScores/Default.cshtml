@@ -1,0 +1,30 @@
+﻿@model IEnumerable<WebApplication8.Models.UserScore>
+
+<div class="top-scores-widget">
+    <h4>Топ-10 игроков</h4>
+    <ol>
+        @foreach (var user in Model)
+        {
+            <li>
+                <strong>@user.Name</strong> — @user.Score
+            </li>
+        }
+    </ol>
+</div>
+
+<style>
+    .top-scores-widget {
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+    }
+
+        .top-scores-widget h4 {
+            margin: 0 0 8px 0;
+        }
+
+        .top-scores-widget ol {
+            margin: 0;
+            padding-left: 18px;
+        }
+</style>
